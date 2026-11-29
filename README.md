@@ -10,7 +10,7 @@ Interactive 3D far-field antenna pattern, Fresnel clearance, and RF link budget 
   - **Yagi-Uda**: directional end-fire main lobe with configurable gain (`7 dBi` to `15 dBi`) and front-to-back ratio.
   - **Microstrip Patch**: broadside hemispherical lobe (`6 dBi` to `10 dBi`) with ground-plane back-lobe suppression.
   - **Parabolic Dish**: circular-aperture Airy diffraction pattern `|2 * J1(u) / u|` (`18 dBi` to `30 dBi`) with narrow pencil beam and concentric sidelobe rings.
-  - **Sectoral BTS**: independent horizontal beamwidth (`65 deg` / `90 deg` / `120 deg`) and narrow elevation array steering via mechanical/electrical downtilt (`-15 deg` to `+15 deg`).
+  - **Sectoral BTS**: independent horizontal beamwidth (`65 deg` / `90 deg` / `120 deg`), configurable gain (`12 dBi` to `19 dBi`), and narrow elevation array steering via mechanical/electrical downtilt (`-15 deg` to `+15 deg`).
 - **3D Slicer, Polar Cuts & Dark/Light Theme** (`src/scene/RadiationLobeMesh.tsx`, `src/components/PolarPlot2D.tsx`):
   - Toggle E-Plane (amber) and H-Plane (emerald) cross-sections in 3D alongside live 2D SVG polar charts, `-3 dB` HPBW metrics, and logarithmic (`dBi`) / linear power scales.
   - Smooth preset camera navigation (`Iso 3D`, `Top`, `Side`, `Boresight`, `Reset`) decoupled from parameter edits so manual orbit stays locked while dragging sliders.
@@ -27,7 +27,7 @@ Interactive 3D far-field antenna pattern, Fresnel clearance, and RF link budget 
   - Receiver service profiles (**5G NR / LTE**, **Wi-Fi 6**, **LoRa / LPWAN**, **PtP Microwave**) calculating slant distance, EIRP, pattern loss, FSPL, 2-ray delta, diffraction/penetration loss, received power (`dBm`), and fade margin (`dB`).
 - **Engineering Exports, URL Sync & LinkSight RF Handoff** (`src/lib/exporters.ts`, `src/lib/urlState.ts`, `src/components/ExportPanel.tsx`):
   - Download **MSI/Planet (`.msi`)** (`360° H / 360° V` attenuation tables), **3D Pattern Grid (`.csv`)** (`5°` spherical dataset), **2D Polar Cuts (`.svg`)** standalone datasheets, and **3D Viewport (`.png`)** high-DPI WebGL snapshots.
-  - Live debounced URL query-parameter synchronization with one-click share link copy and direct parameter handoff (`freq`, `gain`, `txPower`, `azimuth`, `downtilt`, `towerHeight`, `beamwidth`) to `https://rf.andresptr.site/`.
+  - Live debounced URL query-parameter synchronization with one-click share link copy and direct parameter handoff (`source=antennalab`, `antennaType`, `freq`, `gain`, `txPower`, `azimuth`, `downtilt`, `towerHeight`, plus `beamwidth` when `type === 'sector'`) to `https://rf.andresptr.site/`.
 
 ## Scripts
 
