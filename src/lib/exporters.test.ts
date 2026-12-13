@@ -135,7 +135,7 @@ describe('exporters and URL state codec', () => {
 
   it('builds a valid LinkSight RF handoff URL with standard RF parameters', () => {
     const url = buildLinkSightUrl(DEFAULT_ANTENNA_PARAMS, DEFAULT_SCENARIO);
-    expect(url).toContain('https://rf.andresptr.site/?');
+    expect(url).toContain('https://rf.andresptr.id/?');
     expect(url).toContain('source=antennalab');
     expect(url).toContain('antennaType=sector');
     expect(url).toContain('freq=2437');

@@ -59,7 +59,7 @@ export function LabHeader({
 
       <nav className="lab-header-nav" aria-label="Related RF tools">
         <a
-          href="https://rf.andresptr.site/"
+          href="https://rf.andresptr.id/"
           target="_blank"
           rel="noopener noreferrer"
           className="header-ext-link"
@@ -67,7 +67,7 @@ export function LabHeader({
           LinkSight RF
         </a>
         <a
-          href="https://radio.andresptr.site/"
+          href="https://radio.andresptr.id/"
           target="_blank"
           rel="noopener noreferrer"
           className="header-ext-link"

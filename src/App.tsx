@@ -240,7 +240,7 @@ export function App() {
         <p>
           AntennaLab 3D: analytical far-field simulator for{' '}
           <a
-            href="https://andresptr.site/"
+            href="https://andresptr.id/"
             target="_blank"
             rel="noopener noreferrer"
           >

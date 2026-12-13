@@ -198,5 +198,5 @@ export function buildLinkSightUrl(
   if (params.type === 'sector') {
     q.set('beamwidth', String(params.sectorBeamwidthDeg));
   }
-  return `https://rf.andresptr.site/?${q.toString()}`;
+  return `https://rf.andresptr.id/?${q.toString()}`;
 }

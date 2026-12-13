@@ -1,7 +1,7 @@
 # AntennaLab 3D (`3d-antenna`)
 
 ## Architecture & Runtime
-- Static single-page 3D RF radiation and propagation laboratory built with Vite 8, React 19, TypeScript, Tailwind CSS v4, and React Three Fiber for `https://antenna.andresptr.site`.
+- Static single-page 3D RF radiation and propagation laboratory built with Vite 8, React 19, TypeScript, Tailwind CSS v4, and React Three Fiber for `https://antenna.andresptr.id`.
 - Static build outputs to `dist/` and is intended for OpenResty serving at `/opt/1panel/apps/openresty/openresty/www/sites/antenna.andresptr.site/index`.
 
 ## Verification Commands
