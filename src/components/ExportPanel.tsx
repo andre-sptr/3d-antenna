@@ -167,7 +167,7 @@ export function ExportPanel({
           RF Planning Handoff
         </h2>
         <p className="topology-note">
-          Apply frequency, gain, TX power, and tower height in LinkSight RF. Antenna orientation is shown for reference.
+          Apply frequency, gain, TX power, tower height, and antenna direction in LinkSight RF. Azimuth 0° points east here.
         </p>
         <a
           href={linkSightUrl}
