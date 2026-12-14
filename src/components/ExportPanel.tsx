@@ -167,7 +167,7 @@ export function ExportPanel({
           RF Planning Handoff
         </h2>
         <p className="topology-note">
-          Carry frequency, gain, TX power, azimuth, downtilt, and tower height into LinkSight RF terrain planning.
+          Apply frequency, gain, TX power, and tower height in LinkSight RF. Antenna orientation is shown for reference.
         </p>
         <a
           href={linkSightUrl}

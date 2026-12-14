@@ -27,7 +27,7 @@ Interactive 3D far-field antenna pattern, Fresnel clearance, and RF link budget 
   - Receiver service profiles (**5G NR / LTE**, **Wi-Fi 6**, **LoRa / LPWAN**, **PtP Microwave**) calculating slant distance, EIRP, pattern loss, FSPL, 2-ray delta, diffraction/penetration loss, received power (`dBm`), and fade margin (`dB`).
 - **Engineering Exports, URL Sync & LinkSight RF Handoff** (`src/lib/exporters.ts`, `src/lib/urlState.ts`, `src/components/ExportPanel.tsx`):
   - Download **MSI/Planet (`.msi`)** (`360° H / 360° V` attenuation tables), **3D Pattern Grid (`.csv`)** (`5°` spherical dataset), **2D Polar Cuts (`.svg`)** standalone datasheets, and **3D Viewport (`.png`)** high-DPI WebGL snapshots.
-  - Live debounced URL query-parameter synchronization with one-click share link copy and direct parameter handoff (`source=antennalab`, `antennaType`, `freq`, `gain`, `txPower`, `azimuth`, `downtilt`, `towerHeight`, plus `beamwidth` when `type === 'sector'`) to `https://rf.andresptr.id/`.
+  - Copy a share link to the current lab settings. **Open in LinkSight RF** sends the settings to `https://rf.andresptr.id/` using `source=antennalab`. LinkSight applies `freq` (MHz), `gain` (dBi), `txPower` (dBm) and `towerHeight` (m) to the channel and TX site. It displays `antennaType`, `azimuth`, `downtilt` and sector `beamwidth` as reference values in Radio & Model. The link budget uses the supplied gain without directional correction.
 
 ## Scripts
 
