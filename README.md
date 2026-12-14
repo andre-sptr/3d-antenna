@@ -31,6 +31,8 @@ Interactive 3D far-field antenna pattern, Fresnel clearance, and RF link budget 
 
 ## Scripts
 
+Use Node.js 26 as on the VPS. The locked Vitest 5 toolchain also supports Node 22 from 22.12 and Node 24. Run `npm ci` in a fresh checkout before the commands below.
+
 ```bash
 npm run dev        # Start local Vite dev server on 127.0.0.1:5174
 npm run typecheck  # Run TypeScript compiler checks
